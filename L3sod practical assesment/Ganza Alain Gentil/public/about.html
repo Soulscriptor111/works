@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganza || About Me</title>
+    <link rel="stylesheet" href="../style.css">
+    <script>if(localStorage.getItem('userSession')!=='true'){alert("Please login first!");window.location.href='../index.html';}</script>
+</head>
+<body>
+
+    <div class="nav">
+        <div class="logo"><img src="../photos/logo.png" alt="Logo"></div>
+
+        <button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+
+        <div class="container" id="navContainer">
+            <div class="nav-links-box">
+                <ul>
+                    <li><a href="./home.html" data-i18n="nav-home">Home</a></li>
+                    <li><a href="./about.html" data-i18n="nav-about">About Me</a></li>
+                    <li><a href="./contact.html" data-i18n="nav-contact">Contact</a></li>
+                </ul>
+            </div>
+            <button id="logout-btn" data-i18n="logout-btn">Logout</button>
+        </div>
+
+        <select id="lang">
+            <option value="en">English</option>
+            <option value="fr">French</option>
+        </select>
+    </div>
+
+    <div class="hero-section">
+        <h1 data-i18n="nav-about">About Me</h1>
+    </div>
+
+    <div class="portfolio-container" style="margin-top: 10px; margin-bottom: 40px;">
+        <div class="card">
+            <div class="card-content" style="text-align: center; padding: 30px 20px;">
+                <div style="font-size: 2.5rem; margin-bottom: 15px;">🎯</div>
+                <h3 class="card-title" data-i18n="about-mission-title" style="background: linear-gradient(to right, var(--text-primary), var(--accent-cyan)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-size: 1.5rem; display: inline-block;">Our Mission</h3>
+                <p class="card-desc" data-i18n="about-mission-desc" style="margin-top: 15px; font-size: 0.95rem; line-height: 1.6;">To craft ultra-lightweight, lightning-fast web architectures that prioritize functional accessibility, minimalism, and flawless localization setups for global reach.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content" style="text-align: center; padding: 30px 20px;">
+                <div style="font-size: 2.5rem; margin-bottom: 15px;">👁️‍🗨️</div>
+                <h3 class="card-title" data-i18n="about-vision-title" style="background: linear-gradient(to right, var(--accent-purple), var(--accent-cyan)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-size: 1.5rem; display: inline-block;">Our Vision</h3>
+                <p class="card-desc" data-i18n="about-vision-desc" style="margin-top: 15px; font-size: 0.95rem; line-height: 1.6;">To redefine localized workspace layouts where interaction boundaries collapse, delivering high-fidelity performance screens across all screen parameters securely.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-links">
+            <a href="./privacy.html" data-i18n="footer-privacy">Privacy Policy</a>
+            <a href="./terms.html" data-i18n="footer-terms">Terms of Service</a>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Gentil Dev. All rights reserved.</p>
+            <div id="live-clock">00:00:00</div>
+        </div>
+    </footer>
+
+    <script src="../main.js"></script>
+</body>
+</html>

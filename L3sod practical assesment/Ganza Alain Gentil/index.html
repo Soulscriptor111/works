@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganza || Index</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="nav">
+        <div class="logo"><img src="./photos/logo.png" alt="Logo"></div>
+
+        <button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+
+        <div class="container" id="navContainer">
+            <div class="nav-links-box">
+                <ul>
+                    <li><a href="./public/home.html" data-i18n="nav-home">Home</a></li>
+                    <li><a href="./public/about.html" data-i18n="nav-about">About Me</a></li>
+                    <li><a href="./public/contact.html" data-i18n="nav-contact">Contact</a></li>
+                </ul>
+            </div>
+            <button id="show" data-i18n="login-btn">Login</button>
+        </div>
+
+        <select id="lang">
+            <option value="en">English</option>
+            <option value="fr">French</option>
+        </select>
+    </div>
+
+    <div class="hero-section">
+        <h1 id="hero-title" data-i18n="hero-title">Welcome, I am Gentil Dev</h1>
+    </div>
+
+    <div class="loginForm" id="loginCont">
+        <form id="form">
+            <h1 id="form-title" data-i18n="form-title">Join Me</h1>
+            <input type="text" id="input-user" data-i18n="input-user" placeholder="Username" required>
+            <input type="password" id="input-pass" data-i18n="input-pass" placeholder="password" required>
+            <button type="submit" class="submit-btn" id="btn-submit" data-i18n="btn-submit">Join</button>
+        </form>
+    </div>
+
+    <div class="portfolio-container">
+        <div class="card">
+            <div class="card-content">
+                <h3 class="card-title" data-i18n="proj-1-title">Project One</h3>
+                <p class="card-desc" data-i18n="proj-1-desc">A web development application built with modern technologies.</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-content">
+                <h3 class="card-title" data-i18n="proj-2-title">Project Two</h3>
+                <p class="card-desc" data-i18n="proj-2-desc">An interactive user interface showcasing smooth animations.</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-content">
+                <h3 class="card-title" data-i18n="proj-3-title">Project Three</h3>
+                <p class="card-desc" data-i18n="proj-3-desc">A mobile-responsive design optimized for performance.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-links">
+            <a href="./public/privacy.html" data-i18n="footer-privacy">Privacy Policy</a>
+            <a href="./public/terms.html" data-i18n="footer-terms">Terms of Service</a>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Gentil Dev. All rights reserved.</p>
+            <div id="live-clock">00:00:00</div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
