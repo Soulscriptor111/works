@@ -16,7 +16,7 @@
 
 html, body {
   width: 100%;
-  min-height: 100%;
+  min-height: 100vh;
   background: url(./photos/project3.jpg);
   color: var(--text-primary);
   font-family: system-ui, -apple-system, sans-serif;
